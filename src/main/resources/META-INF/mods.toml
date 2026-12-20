@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="voxelstrike"
+version="1.0.0"
+displayName="Voxel Strike"
+description='''
+Воксельные БПЛА, крылатые и баллистические ракеты, РСЗО «Град» и мобильная огневая группа на пикапе.
+'''
+
+[[dependencies.voxelstrike]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.voxelstrike]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
